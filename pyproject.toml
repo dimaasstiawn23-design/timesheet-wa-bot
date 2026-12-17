@@ -1,0 +1,20 @@
+[project]
+name = "timesheet-wa-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "dimas", email = "dimaasstiawn23@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.66.0",
+    "schedule>=1.2.2",
+]
+
+[project.scripts]
+timesheet-wa-bot = "timesheet_wa_bot:main"
+
+[build-system]
+requires = ["uv_build>=0.12.19,<0.13.0"]
+build-backend = "uv_build"

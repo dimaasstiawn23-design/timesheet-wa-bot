@@ -1,0 +1,16 @@
+# Virtual environment & cache Python
+.venv/
+__pycache__/
+*.pyc
+
+# Sesi login browser (KRUSIAL - berisi cookies & auth!)
+wa_profile/
+d365_profile/
+
+# Database, log, & bukti screenshot lokal
+timesheet_bot.db
+bot.log
+proof_*.png
+
+# File konfigurasi lokal (jika berisi nomor HP / URL internal)
+config.json
